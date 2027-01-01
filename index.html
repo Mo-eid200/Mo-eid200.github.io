@@ -7,6 +7,11 @@
 <meta name="description" content="Mohamed Eid researches the stability of multi-agent AI with control theory, and builds the AI platform and products of OpenQCore in Tirana.">
 <meta name="author" content="Mohamed Eid">
 <link rel="canonical" href="https://mo-eid200.github.io/">
+<link rel="alternate" hreflang="en" href="https://mo-eid200.github.io/">
+<link rel="alternate" hreflang="ar" href="https://mo-eid200.github.io/ar/">
+<link rel="alternate" hreflang="sq" href="https://mo-eid200.github.io/sq/">
+<link rel="alternate" hreflang="x-default" href="https://mo-eid200.github.io/">
+<link rel="icon" href="img/mohamed-eid.jpg">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Mohamed Eid, AI Systems Engineer and Researcher">
 <meta property="og:description" content="Control theory for multi-agent AI, and the platform and products that put it to work.">
@@ -20,13 +25,14 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {"@type": "ProfilePage", "@id": "https://mo-eid200.github.io/#page", "url": "https://mo-eid200.github.io/", "inLanguage": "en", "mainEntity": {"@id": "https://mo-eid200.github.io/#person"}},
     {
       "@type": "Person",
       "@id": "https://mo-eid200.github.io/#person",
       "name": "Mohamed Eid",
-      "alternateName": ["Mohamed Mohamed Atta Mohamed Eid", "Mohamed A. Eid"],
+      "alternateName": ["Mohamed Mohamed Atta Mohamed Eid", "Mohamed A. Eid", "محمد عيد"],
       "url": "https://mo-eid200.github.io/",
-      "image": "https://github.com/Mo-eid200.png?size=400",
+      "image": {"@type": "ImageObject", "url": "https://mo-eid200.github.io/img/mohamed-eid.jpg", "width": 460, "height": 460, "caption": "Mohamed Eid, محمد عيد"},
       "worksFor": {"@type": "Organization", "name": "OpenQCore", "url": "https://www.openqcore.com"},
       "jobTitle": "AI Systems and Telecommunications Engineer, Researcher",
       "description": "Telecommunications engineer who researches the stability of multi-agent AI with control theory and builds production AI systems end to end.",
@@ -97,7 +103,7 @@ p { margin: 0; }
 /* ---------- header ---------- */
 .top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
 .top .wrap { display: flex; align-items: center; gap: 28px; height: 64px; }
-.mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--ink); color: var(--paper); font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .5px; text-decoration: none; margin-right: auto; }
+.mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--ink); color: var(--paper); font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .5px; text-decoration: none; margin-inline-end: auto; }
 .top nav { display: flex; gap: 24px; font-size: 15px; }
 .top nav a { color: var(--slate); text-decoration: none; }
 .top nav a:hover { color: var(--ink); }
@@ -109,6 +115,26 @@ p { margin: 0; }
 .btn.small { height: 38px; padding: 0 14px; font-size: 14px; }
 .icon-btn { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--rule); background: none; color: var(--slate); cursor: pointer; }
 .icon-btn:hover { color: var(--ink); border-color: var(--ink); }
+
+.langs { display: flex; gap: 2px; font-size: 14px; }
+.langs a { padding: 8px 9px; border-radius: 8px; color: var(--slate); text-decoration: none; line-height: 1.3; }
+.langs a:hover { color: var(--ink); }
+.langs a[aria-current] { color: var(--ink); font-weight: 600; background: color-mix(in srgb, var(--ink) 7%, transparent); }
+
+/* Arabic: right to left, its own face, and no tightened letters, which would break the joins */
+@font-face { font-family: "Plex Arabic"; src: url("fonts/plex-ar-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Plex Arabic"; src: url("fonts/plex-ar-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Plex Arabic"; src: url("fonts/plex-ar-600.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Plex Arabic"; src: url("fonts/plex-ar-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+.langs [lang="ar"] { font-family: "Plex Arabic", var(--body); }
+html[lang="ar"] { --display: "Plex Arabic", "Archivo", sans-serif; --body: "Plex Arabic", "IBM Plex Sans", system-ui, sans-serif; }
+html[lang="ar"] body { line-height: 1.8; }
+html[lang="ar"] :is(h1, h2, h3, .statement, .evidence strong) { letter-spacing: 0 !important; line-height: 1.35 !important; }
+html[lang="ar"] :is(.btn, .verdict) { line-height: 1.4; }
+html[lang="ar"] .verdict { font-family: var(--body); }
+html[lang="ar"] .series .next::before { content: "4\060C 5"; }
+html[lang="ar"] .series h4[dir="ltr"] { text-align: right; }
+.screen, .gain, .seg, .map svg, .diagram svg { direction: ltr; }
 
 /* ---------- hero ---------- */
 .hero { padding: 64px 0 72px; }
@@ -150,8 +176,8 @@ p { margin: 0; }
 /* ---------- evidence ---------- */
 .evidence { border-block: 1px solid var(--rule); background: var(--panel); }
 .evidence ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); }
-.evidence li { padding: 26px 24px 28px; border-left: 1px solid var(--rule); font-size: 15px; color: var(--slate); }
-.evidence li:first-child { border-left: 0; padding-left: 0; }
+.evidence li { padding: 26px 24px 28px; border-inline-start: 1px solid var(--rule); font-size: 15px; color: var(--slate); }
+.evidence li:first-child { border-inline-start: 0; padding-inline-start: 0; }
 .evidence strong { display: block; font-family: var(--display); font-weight: 700; font-variation-settings: "wdth" 100; font-size: 34px; line-height: 1.05; color: var(--ink); margin-bottom: 6px; letter-spacing: -.5px; }
 
 /* ---------- sections ---------- */
@@ -165,7 +191,7 @@ p { margin: 0; }
 .case h3 { font-size: 28px; font-weight: 700; font-variation-settings: "wdth" 100; letter-spacing: -.4px; margin-bottom: 4px; }
 .case .role { color: var(--slate); font-size: 15px; margin-bottom: 18px; }
 .case p { max-width: 54ch; margin-bottom: 14px; }
-.case ul { margin: 0 0 18px; padding-left: 18px; color: var(--slate); max-width: 54ch; }
+.case ul { margin: 0 0 18px; padding-inline-start: 18px; color: var(--slate); max-width: 54ch; }
 .case li { margin-bottom: 6px; }
 .case li b { color: var(--ink); font-weight: 600; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -235,9 +261,9 @@ p { margin: 0; }
 .catalog dd { margin: 0; color: var(--slate); font-size: 16px; }
 
 /* experience timeline: a real sequence */
-.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--rule); margin-left: 6px; }
-.timeline li { position: relative; padding: 0 0 34px 30px; }
-.timeline li::before { content: ""; position: absolute; left: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
+.timeline { list-style: none; margin: 0; padding: 0; border-inline-start: 2px solid var(--rule); margin-inline-start: 6px; }
+.timeline li { position: relative; padding: 0 0 34px; padding-inline-start: 30px; }
+.timeline li::before { content: ""; position: absolute; inset-inline-start: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
 .timeline li:first-child::before { background: var(--cobalt); border-color: var(--cobalt); }
 .timeline .when { font-size: 14.5px; color: var(--slate); }
 .timeline h3 { font-family: var(--body); font-size: 18.5px; font-weight: 600; margin: 2px 0 6px; }
@@ -267,7 +293,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 @media (max-width: 980px) {
   .hero .wrap, .case { grid-template-columns: 1fr; gap: 36px; }
   .evidence ul { grid-template-columns: repeat(2, 1fr); }
-  .evidence li:nth-child(3) { border-left: 0; padding-left: 0; }
+  .evidence li:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
   .evidence li:nth-child(n+3) { border-top: 1px solid var(--rule); }
   .skills { grid-template-columns: repeat(2, 1fr); }
   .lead, .pair { grid-template-columns: 1fr; gap: 32px; }
@@ -283,7 +309,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   body { font-size: 16px; }
   .hero { padding-top: 36px; }
   .evidence ul, .skills, .edu { grid-template-columns: 1fr; }
-  .evidence li { border-left: 0 !important; padding-left: 0 !important; border-top: 1px solid var(--rule); }
+  .evidence li { border-inline-start: 0 !important; padding-inline-start: 0 !important; border-top: 1px solid var(--rule); }
   .evidence li:first-child { border-top: 0; }
   .block { padding-top: 72px; }
   .product, .product.flip { grid-template-columns: 1fr; gap: 26px; padding: 36px 0 0; }
@@ -295,12 +321,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .series .next::before { font-size: 22px; }
   .sub { margin-top: 56px; }
   .controls { grid-template-columns: 1fr; gap: 8px; }
+  .gain { margin-top: 14px; }
   .id { gap: 18px; }
   .face { width: 104px; height: 104px; font-size: 32px; }
   .m-tick, .m-val { font-size: 19px; } .m-text { font-size: 21px; }
   .hero h1 { font-size: 32px; letter-spacing: -.6px; }
   .scope { padding: 12px; }
   .top .btn.small { display: none; }
+}
+@media (max-width: 359px) {
+  .id { gap: 14px; } .face { width: 80px; height: 80px; } .hero h1 { font-size: 26px; }
+  .top .wrap { gap: 10px; } .langs a { padding: 8px 6px; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 </style>
@@ -317,6 +348,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <a href="#experience">Background</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language"><a href="https://mo-eid200.github.io/" hreflang="en" lang="en" aria-current="page">English</a><a href="https://mo-eid200.github.io/ar/" hreflang="ar" lang="ar">العربية</a><a href="https://mo-eid200.github.io/sq/" hreflang="sq" lang="sq">Shqip</a></div>
     <a class="btn small" href="Mohamed_Eid_CV.pdf">Download CV</a>
     <button class="icon-btn" id="theme" aria-label="Switch between light and dark theme">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -329,7 +361,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="wrap">
     <div>
       <div class="id">
-        <span class="face"><img src="https://github.com/Mo-eid200.png?size=400" alt="Portrait of Mohamed Eid" width="148" height="148" onerror="this.remove()"></span>
+        <span class="face"><img src="img/mohamed-eid.jpg" alt="Mohamed Eid, AI systems engineer and founder of OpenQCore" width="148" height="148" onerror="this.remove()"></span>
         <div>
           <h1>Mohamed Eid</h1>
           <p class="title">AI systems and telecommunications engineer. Independent researcher, preparing a PhD</p>
@@ -490,7 +522,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <h3>QChat</h3>
         <p class="role">AI assistant on the web and Android</p>
         <p>Ask, write, talk and create with Quark, in nine languages on the phone. It searches with sources, makes pictures and video, runs code, and keeps a memory that you can read and erase.</p>
-        <p class="status"><b>Live</b> on the web. The Android app is in testing on Google Play.</p>
+        <p class="status"><b>Live</b> on the web. The Android app is in review at Google Play.</p>
         <a class="btn" href="https://www.chatqxt.com">Try it at chatqxt.com</a>
       </div>
     </article>
@@ -501,8 +533,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <h3>VENDII</h3>
         <p class="role">Marketplace for homes, vehicles and jobs</p>
         <p>Say what you need in your own words and VENDII finds it. It runs on OpenQCore's AI and covers listings, bookings, hiring, messaging and a social feed, starting from Albania.</p>
-        <p class="status"><b>Live</b> on the web. The Android app is in review at Google Play.</p>
-        <a class="btn" href="https://vendii.net">See it at vendii.net</a>
+        <p class="status"><b>Live</b> on the web and on Google Play.</p>
+        <a class="btn" href="https://vendii.net">See it at vendii.net</a> <a class="btn" href="https://play.google.com/store/apps/details?id=net.vendii.app">Get the Android app</a>
       </div>
     </article>
 
@@ -666,6 +698,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   /* ---------- the instrument ----------
      e[t+1] = e[t] - k * N * e[t-D]; stable iff K = kN < kappa(D) = 2 sin(pi / (2(2D+1))) */
+  var L = { ok: "Converges", warn: "Sustained oscillation", bad: "Diverges", limit: "limit", scale: "scale", none: "No delay", one: "1 step", many: "{n} steps", three: "{n} steps" };
   var state = { n: 2, d: 1, k: 0.30 };
   var canvas = document.getElementById("plot"), ctx = canvas.getContext("2d");
   var readout = document.getElementById("readout"), verdict = document.getElementById("verdict");
@@ -678,9 +711,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   function classify() {
     var K = state.k * state.n, kap = kappa(state.d), m = K / kap;
-    if (m < 0.97) return { s: "ok", label: "Converges", K: K, kap: kap };
-    if (m <= 1.03) return { s: "warn", label: "Sustained oscillation", K: K, kap: kap };
-    return { s: "bad", label: "Diverges", K: K, kap: kap };
+    if (m < 0.97) return { s: "ok", label: L.ok, K: K, kap: kap };
+    if (m <= 1.03) return { s: "warn", label: L.warn, K: K, kap: kap };
+    return { s: "bad", label: L.bad, K: K, kap: kap };
   }
 
   function reset() {
@@ -705,12 +738,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     var c = classify();
     verdict.textContent = c.label; verdict.dataset.state = c.s;
     plotState(c);
-    readout.innerHTML = "K = N×k = <b>" + c.K.toFixed(2) + "</b><br>limit κ(D) = <b>" + c.kap.toFixed(3) + "</b>";
+    readout.innerHTML = "K = N×k = <b>" + c.K.toFixed(2) + "</b><br>" + L.limit + " κ(D) = <b>" + c.kap.toFixed(3) + "</b>";
     var lim = c.kap / state.n, min = +slider.min, max = +slider.max;
     var pct = Math.min(1, Math.max(0, (lim - min) / (max - min)));
     bound.style.left = "calc(" + (pct * 100) + "% + " + (8 - pct * 16) + "px)";
     bound.style.display = lim > max ? "none" : "";
-    bound.textContent = "limit " + lim.toFixed(2);
+    bound.textContent = L.limit + " " + lim.toFixed(2);
   }
 
   function size() {
@@ -743,7 +776,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ctx.stroke(); ctx.shadowBlur = 0;
     var last = series[series.length - 1];
     ctx.fillStyle = color; ctx.beginPath(); ctx.arc((series.length - 1) * dx, mid - last * amp, 3.5, 0, 7); ctx.fill();
-    if (peak > 1.5) { ctx.fillStyle = css("--slate"); ctx.font = "500 11.5px IBM Plex Mono, monospace"; ctx.fillText("scale \u00d7" + (peak < 1000 ? peak.toFixed(0) : peak.toExponential(0)), 10, h - 10); }
+    if (peak > 1.5) { ctx.fillStyle = css("--slate"); ctx.font = "500 11.5px IBM Plex Mono, monospace"; ctx.fillText(L.scale + " \u00d7" + (peak < 1000 ? peak.toFixed(0) : peak.toExponential(0)), 10, h - 10); }
   }
 
   function loop() {
@@ -784,7 +817,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     var pts = [];
     for (var d = 0; d <= DMAX; d++) {
       pts.push(mx(d) + " " + my(kappa(d)));
-      put("map-grid", "text", { class: "m-tick", x: mx(d), y: MY + MH + 22, "text-anchor": d === 0 ? "start" : d === DMAX ? "end" : "middle" }, d === 0 ? "No delay" : d === 1 ? "1 step" : d + " steps");
+      put("map-grid", "text", { class: "m-tick", x: mx(d), y: MY + MH + 22, "text-anchor": d === 0 ? "start" : d === DMAX ? "end" : "middle" }, d === 0 ? L.none : d === 1 ? L.one : (d === 2 ? L.many : L.three).replace("{n}", d));
       put("map-points", "circle", { class: "m-node", cx: mx(d), cy: my(kappa(d)), r: 4.5 });
       put("map-points", "text", { class: "m-val", x: mx(d) + (d === DMAX ? 0 : 10), y: my(kappa(d)) - 12, "text-anchor": d === DMAX ? "end" : "start" }, kappa(d).toFixed(2).replace(".00", ""));
     }

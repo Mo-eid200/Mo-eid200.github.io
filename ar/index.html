@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد عيد، مهندس أنظمة ذكاء اصطناعي واتصالات وباحث</title>
+<meta name="description" content="محمد عيد (Mohamed Eid) باحث في استقرار الذكاء الاصطناعي متعدد الوكلاء بنظرية التحكم، ومهندس منصة ومنتجات OpenQCore في تيرانا.">
+<meta name="author" content="Mohamed Eid">
+<link rel="canonical" href="https://mo-eid200.github.io/ar/">
+<link rel="alternate" hreflang="en" href="https://mo-eid200.github.io/">
+<link rel="alternate" hreflang="ar" href="https://mo-eid200.github.io/ar/">
+<link rel="alternate" hreflang="sq" href="https://mo-eid200.github.io/sq/">
+<link rel="alternate" hreflang="x-default" href="https://mo-eid200.github.io/">
+<link rel="icon" href="../img/mohamed-eid.jpg">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="محمد عيد، مهندس أنظمة ذكاء اصطناعي واتصالات وباحث">
+<meta property="og:description" content="نظرية التحكم للذكاء الاصطناعي متعدد الوكلاء، والمنصة والمنتجات التي تطبقها.">
+<meta property="og:url" content="https://mo-eid200.github.io/ar/">
+<meta property="og:image" content="https://mo-eid200.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EEF1F4">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "ProfilePage", "@id": "https://mo-eid200.github.io/ar/#page", "url": "https://mo-eid200.github.io/ar/", "inLanguage": "ar", "mainEntity": {"@id": "https://mo-eid200.github.io/#person"}},
+    {
+      "@type": "Person",
+      "@id": "https://mo-eid200.github.io/#person",
+      "name": "Mohamed Eid",
+      "alternateName": ["Mohamed Mohamed Atta Mohamed Eid", "Mohamed A. Eid", "محمد عيد"],
+      "url": "https://mo-eid200.github.io/",
+      "image": {"@type": "ImageObject", "url": "https://mo-eid200.github.io/img/mohamed-eid.jpg", "width": 460, "height": 460, "caption": "Mohamed Eid, محمد عيد"},
+      "worksFor": {"@type": "Organization", "name": "OpenQCore", "url": "https://www.openqcore.com"},
+      "jobTitle": "AI Systems and Telecommunications Engineer, Researcher",
+      "description": "Telecommunications engineer who researches the stability of multi-agent AI with control theory and builds production AI systems end to end.",
+      "email": "mailto:MohamedAEid@outlook.com",
+      "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0008-8404-978X"},
+      "sameAs": [
+        "https://orcid.org/0009-0008-8404-978X",
+        "https://www.linkedin.com/in/mohamed-eid-489670262",
+        "https://github.com/Mo-eid200",
+        "https://www.researchgate.net/profile/Mohamed-Eid-91",
+        "https://scholar.google.com/citations?user=CG0E2cQAAAAJ"
+      ],
+      "knowsAbout": ["Multi-agent systems", "LLM agents", "Agentic AI", "AI reliability", "Stability of feedback systems", "Time-delay systems", "Control theory", "Retrieval-augmented generation", "Software architecture", "Frontend engineering", "React", "Next.js", "Telecommunications engineering", "Embedded systems"],
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Cairo University"},
+        {"@type": "CollegeOrUniversity", "name": "University of the People"}
+      ]
+    },
+    {"@type": "ScholarlyArticle", "headline": "Reading Stability from Traces: Certifying Multi-Agent LLM Loops with Unknown Delay from Short, Contaminated Execution Logs", "author": {"@id": "https://mo-eid200.github.io/#person"}, "datePublished": "2026-11-17", "url": "https://doi.org/10.5281/zenodo.24322430"},
+    {"@type": "ScholarlyArticle", "headline": "Delay-Induced Instability in Multi-Agent LLM Orchestration: Exact Stability Boundaries and a Delay-Aware Extension of UCCF", "author": {"@id": "https://mo-eid200.github.io/#person"}, "datePublished": "2026", "url": "https://doi.org/10.5281/zenodo.23697430"},
+    {"@type": "ScholarlyArticle", "headline": "Artificial Intelligence Needs Control Theory: Towards Stable, Adaptive, and Autonomous AI Systems", "author": {"@id": "https://mo-eid200.github.io/#person"}, "datePublished": "2026", "url": "https://doi.org/10.5281/zenodo.23378509"},
+    {"@type": "SoftwareSourceCode", "name": "loopstab", "author": {"@id": "https://mo-eid200.github.io/#person"}, "codeRepository": "https://github.com/Mo-eid200/agent-loop-stability", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT"},
+    {"@type": "SoftwareSourceCode", "name": "Final-boundary authorization harness", "author": {"@id": "https://mo-eid200.github.io/#person"}, "codeRepository": "https://github.com/Mo-eid200/final-boundary-harness", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT"}
+  ]
+}
+</script>
+
+<style>
+@font-face { font-family: "Archivo"; src: url("../fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../fonts/plex-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../fonts/plex-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../fonts/plex-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../fonts/plex-mono-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root {
+  --paper: #EEF1F4; --panel: #FFFFFF; --ink: #101828; --slate: #5B6474; --rule: #D5DBE3;
+  --cobalt: #2C4BDB; --cobalt-ink: #FFFFFF;
+  --ok: #0F8B6E; --warn: #B7791F; --bad: #C2412D;
+  --grid: #E3E8EE; --grid-major: #CBD3DD; --screen: #FBFCFD;
+  --display: "Archivo", "Arial Narrow", sans-serif;
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --measure: 66ch;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0E1622; --panel: #142033; --ink: #E7ECF3; --slate: #9AA6B8; --rule: #253349;
+    --cobalt: #7D95FF; --cobalt-ink: #0E1622;
+    --ok: #3CC9A1; --warn: #F0B54A; --bad: #FF7A63;
+    --grid: #1B2a40; --grid-major: #26374F; --screen: #101B2B;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0E1622; --panel: #142033; --ink: #E7ECF3; --slate: #9AA6B8; --rule: #253349;
+  --cobalt: #7D95FF; --cobalt-ink: #0E1622;
+  --ok: #3CC9A1; --warn: #F0B54A; --bad: #FF7A63;
+  --grid: #1B2a40; --grid-major: #26374F; --screen: #101B2B;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.62 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: var(--cobalt); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); margin: 0; }
+p { margin: 0; }
+
+/* ---------- header ---------- */
+.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
+.top .wrap { display: flex; align-items: center; gap: 28px; height: 64px; }
+.mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--ink); color: var(--paper); font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .5px; text-decoration: none; margin-inline-end: auto; }
+.top nav { display: flex; gap: 24px; font-size: 15px; }
+.top nav a { color: var(--slate); text-decoration: none; }
+.top nav a:hover { color: var(--ink); }
+.btn { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 10px; font: 500 15px/1 var(--body); text-decoration: none; border: 1px solid var(--rule); color: var(--ink); background: var(--panel); cursor: pointer; transition: border-color .15s, transform .15s; }
+.btn:hover { border-color: var(--ink); }
+.btn:active { transform: translateY(1px); }
+.btn.solid { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.btn.solid:hover { background: var(--cobalt); border-color: var(--cobalt); color: var(--cobalt-ink); }
+.btn.small { height: 38px; padding: 0 14px; font-size: 14px; }
+.icon-btn { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--rule); background: none; color: var(--slate); cursor: pointer; }
+.icon-btn:hover { color: var(--ink); border-color: var(--ink); }
+
+.langs { display: flex; gap: 2px; font-size: 14px; }
+.langs a { padding: 8px 9px; border-radius: 8px; color: var(--slate); text-decoration: none; line-height: 1.3; }
+.langs a:hover { color: var(--ink); }
+.langs a[aria-current] { color: var(--ink); font-weight: 600; background: color-mix(in srgb, var(--ink) 7%, transparent); }
+
+/* Arabic: right to left, its own face, and no tightened letters, which would break the joins */
+@font-face { font-family: "Plex Arabic"; src: url("../fonts/plex-ar-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Plex Arabic"; src: url("../fonts/plex-ar-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Plex Arabic"; src: url("../fonts/plex-ar-600.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Plex Arabic"; src: url("../fonts/plex-ar-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+.langs [lang="ar"] { font-family: "Plex Arabic", var(--body); }
+html[lang="ar"] { --display: "Plex Arabic", "Archivo", sans-serif; --body: "Plex Arabic", "IBM Plex Sans", system-ui, sans-serif; }
+html[lang="ar"] body { line-height: 1.8; }
+html[lang="ar"] :is(h1, h2, h3, .statement, .evidence strong) { letter-spacing: 0 !important; line-height: 1.35 !important; }
+html[lang="ar"] :is(.btn, .verdict) { line-height: 1.4; }
+html[lang="ar"] .verdict { font-family: var(--body); }
+html[lang="ar"] .series .next::before { content: "4\060C 5"; }
+html[lang="ar"] .series h4[dir="ltr"] { text-align: right; }
+.screen, .gain, .seg, .map svg, .diagram svg { direction: ltr; }
+
+/* ---------- hero ---------- */
+.hero { padding: 64px 0 72px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 56px; align-items: center; }
+.id { display: flex; align-items: center; gap: 26px; margin-bottom: 30px; }
+.face { display: grid; place-items: center; overflow: hidden; width: 148px; height: 148px; flex: none; border-radius: 50%; background: var(--ink); color: var(--paper); font: 700 46px/1 var(--display); border: 4px solid var(--panel); box-shadow: 0 0 0 1px var(--rule), 0 18px 36px -20px rgba(16,24,40,.45); }
+.face::before { content: "ME"; grid-area: 1 / 1; }
+.face img { grid-area: 1 / 1; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+.hero h1 { white-space: nowrap; font-weight: 700; font-variation-settings: "wdth" 100; font-size: clamp(34px, 3.9vw, 54px); line-height: 1; letter-spacing: -1.2px; margin-bottom: 10px; }
+.title { font-size: clamp(17px, 1.5vw, 20px); color: var(--slate); }
+.statement { font-family: var(--display); font-weight: 600; font-variation-settings: "wdth" 100; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.18; letter-spacing: -.4px; max-width: 22ch; margin-bottom: 18px; }
+.pitch { font-size: clamp(17px, 1.4vw, 19px); color: var(--slate); max-width: 44ch; margin-bottom: 30px; }
+.pitch strong { color: var(--ink); font-weight: 500; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+
+/* ---------- the instrument ---------- */
+.scope { margin: 0; background: var(--panel); border: 1px solid var(--rule); border-radius: 18px; padding: 18px; box-shadow: 0 1px 0 var(--rule), 0 24px 48px -28px rgba(16,24,40,.35); }
+.scope-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 2px 4px 12px; }
+.scope-head h2 { font-size: 15px; font-weight: 650; font-variation-settings: "wdth" 100; }
+.verdict { font: 500 13.5px/1 var(--mono); padding: 7px 10px; border-radius: 8px; white-space: nowrap; transition: background .2s, color .2s; }
+.verdict[data-state="ok"] { color: var(--ok); background: color-mix(in srgb, var(--ok) 13%, transparent); }
+.verdict[data-state="warn"] { color: var(--warn); background: color-mix(in srgb, var(--warn) 15%, transparent); }
+.verdict[data-state="bad"] { color: var(--bad); background: color-mix(in srgb, var(--bad) 13%, transparent); }
+.screen { position: relative; border-radius: 12px; overflow: hidden; background: var(--screen); border: 1px solid var(--rule); aspect-ratio: 16 / 8.2; }
+.screen canvas { width: 100%; height: 100%; display: block; }
+.readout { position: absolute; right: 10px; top: 8px; text-align: right; padding: 6px 9px; border-radius: 8px; background: color-mix(in srgb, var(--screen) 86%, transparent); font: 500 12.5px/1.5 var(--mono); color: var(--slate); pointer-events: none; }
+.readout b { color: var(--ink); font-weight: 500; }
+.controls { display: grid; grid-template-columns: auto 1fr; gap: 14px 18px; align-items: center; padding: 18px 4px 6px; }
+.controls label, .controls .lab { font-size: 14px; color: var(--slate); white-space: nowrap; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 10px; padding: 3px; gap: 2px; justify-self: start; }
+.seg button { font: 500 14px/1 var(--mono); min-width: 40px; height: 32px; border: 0; border-radius: 7px; background: none; color: var(--slate); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.gain { position: relative; }
+.gain input { width: 100%; margin: 0; accent-color: var(--cobalt); height: 28px; cursor: pointer; }
+.bound { position: absolute; top: -14px; transform: translateX(-50%); font: 500 11px/1 var(--mono); color: var(--warn); pointer-events: none; white-space: nowrap; transition: left .25s; }
+.bound::after { content: ""; position: absolute; left: 50%; top: 13px; width: 1.5px; height: 24px; background: var(--warn); transform: translateX(-50%); }
+.scope-note { font-size: 14px; color: var(--slate); padding: 10px 4px 2px; border-top: 1px solid var(--rule); margin-top: 10px; }
+
+/* ---------- evidence ---------- */
+.evidence { border-block: 1px solid var(--rule); background: var(--panel); }
+.evidence ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); }
+.evidence li { padding: 26px 24px 28px; border-inline-start: 1px solid var(--rule); font-size: 15px; color: var(--slate); }
+.evidence li:first-child { border-inline-start: 0; padding-inline-start: 0; }
+.evidence strong { display: block; font-family: var(--display); font-weight: 700; font-variation-settings: "wdth" 100; font-size: 34px; line-height: 1.05; color: var(--ink); margin-bottom: 6px; letter-spacing: -.5px; }
+
+/* ---------- sections ---------- */
+.block { padding: 96px 0 24px; }
+.block > .wrap > h2 { font-weight: 700; font-variation-settings: "wdth" 100; font-size: clamp(32px, 4vw, 48px); line-height: 1.02; letter-spacing: -.8px; margin-bottom: 14px; }
+.block > .wrap > .intro { color: var(--slate); max-width: var(--measure); font-size: 18px; margin-bottom: 44px; }
+
+/* case studies */
+.case { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding: 44px 0; border-top: 1px solid var(--rule); }
+.case:last-of-type { border-bottom: 1px solid var(--rule); }
+.case h3 { font-size: 28px; font-weight: 700; font-variation-settings: "wdth" 100; letter-spacing: -.4px; margin-bottom: 4px; }
+.case .role { color: var(--slate); font-size: 15px; margin-bottom: 18px; }
+.case p { max-width: 54ch; margin-bottom: 14px; }
+.case ul { margin: 0 0 18px; padding-inline-start: 18px; color: var(--slate); max-width: 54ch; }
+.case li { margin-bottom: 6px; }
+.case li b { color: var(--ink); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font-size: 13px; padding: 4px 10px; border-radius: 6px; background: color-mix(in srgb, var(--ink) 6%, transparent); color: var(--slate); }
+.diagram { margin: 0; background: var(--panel); border: 1px solid var(--rule); border-radius: 16px; padding: 22px; }
+.diagram svg { width: 100%; height: auto; display: block; }
+.diagram figcaption { font-size: 13.5px; color: var(--slate); margin-top: 12px; }
+.d-box { fill: var(--paper); stroke: var(--rule); }
+.d-box.hot { fill: color-mix(in srgb, var(--cobalt) 12%, var(--panel)); stroke: var(--cobalt); }
+.d-text { fill: var(--ink); font: 500 13px var(--body); }
+.d-sub { fill: var(--slate); font: 400 11.5px var(--body); }
+.d-line { stroke: var(--slate); stroke-width: 1.4; fill: none; }
+
+/* research: lead + map */
+.lead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 56px; align-items: start; margin-bottom: 24px; }
+.lead .intro { color: var(--slate); font-size: 18px; max-width: 52ch; margin-bottom: 16px; }
+.profiles { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15.5px; font-weight: 500; padding-top: 6px; }
+.map { margin: 0; }
+.map svg { width: 100%; height: auto; display: block; }
+.map figcaption { font-size: 14px; color: var(--slate); max-width: 60ch; }
+.m-safe { fill: color-mix(in srgb, var(--cobalt) 11%, transparent); }
+.m-line { fill: none; stroke: var(--cobalt); stroke-width: 2.5; stroke-linejoin: round; }
+.m-node { fill: var(--paper); stroke: var(--cobalt); stroke-width: 2; }
+.m-axis { stroke: var(--grid-major); stroke-width: 1; }
+.m-tick { fill: var(--slate); font: 400 13px var(--body); }
+.m-val { fill: var(--ink); font: 600 13px var(--body); }
+.m-text { fill: var(--cobalt); font: 600 15px var(--body); }
+.m-bad { fill: var(--bad); }
+.m-dot { fill: var(--dot, var(--cobalt)); transition: cx .25s, cy .25s; }
+.m-halo { fill: var(--dot, var(--cobalt)); opacity: .2; transition: cx .25s, cy .25s; }
+.sub { font-size: 24px; font-weight: 700; font-variation-settings: "wdth" 100; letter-spacing: -.3px; margin: 72px 0 20px; }
+#research h4 { font: 600 18.5px/1.36 var(--body); margin: 0 0 8px; text-wrap: pretty; }
+
+/* the series: numbered because it is read in order */
+.series { list-style: none; margin: 0; padding: 0; counter-reset: p; border-top: 1px solid var(--rule); }
+.series li { counter-increment: p; display: grid; grid-template-columns: 74px minmax(0, 1fr) 190px; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--rule); }
+.series li::before { content: counter(p); font: 700 44px/.95 var(--display); font-variation-settings: "wdth" 88; color: var(--cobalt); }
+.series .next::before { content: "4, 5"; color: var(--slate); font-size: 30px; line-height: 1.1; }
+.series p { color: var(--slate); font-size: 16px; max-width: 66ch; }
+.state { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; font-size: 15px; }
+.state span { color: var(--slate); }
+.state em { font-style: normal; font-weight: 600; font-size: 13.5px; color: var(--ok); background: color-mix(in srgb, var(--ok) 13%, transparent); padding: 3px 9px; border-radius: 6px; }
+.state a { font-weight: 500; }
+
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; border-top: 1px solid var(--rule); padding-top: 26px; }
+.pair p, .trio p { color: var(--slate); font-size: 16px; margin-bottom: 10px; }
+.pair .facts { color: var(--ink); }
+.pair a { font-weight: 500; font-size: 15.5px; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; border-top: 1px solid var(--rule); padding-top: 26px; }
+
+/* products */
+#products .intro { margin-bottom: 22px; }
+.visit { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 48px; }
+.product { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 72px; align-items: center; padding: 48px 0; border-top: 1px solid var(--rule); }
+.product.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); }
+.product.flip .shot { order: 2; }
+.shot { height: 430px; overflow: hidden; border-radius: 30px 30px 0 0; border: 1px solid var(--rule); border-bottom: 0; background: #0a0a0b; padding: 7px 7px 0; margin-bottom: -48px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 23px 23px 0 0; }
+.product h3 { font-size: 38px; font-weight: 700; font-variation-settings: "wdth" 100; letter-spacing: -.7px; line-height: 1.05; margin-bottom: 6px; }
+.product .role { color: var(--slate); margin-bottom: 18px; }
+.product p { max-width: 54ch; margin-bottom: 14px; }
+.product .status { color: var(--slate); font-size: 16px; margin-bottom: 22px; }
+.product .status b { color: var(--ok); font-weight: 600; }
+.catalog { margin: 0; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.catalog div { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.catalog dt { font-weight: 600; }
+.catalog dd { margin: 0; color: var(--slate); font-size: 16px; }
+
+/* experience timeline: a real sequence */
+.timeline { list-style: none; margin: 0; padding: 0; border-inline-start: 2px solid var(--rule); margin-inline-start: 6px; }
+.timeline li { position: relative; padding: 0 0 34px; padding-inline-start: 30px; }
+.timeline li::before { content: ""; position: absolute; inset-inline-start: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
+.timeline li:first-child::before { background: var(--cobalt); border-color: var(--cobalt); }
+.timeline .when { font-size: 14.5px; color: var(--slate); }
+.timeline h3 { font-family: var(--body); font-size: 18.5px; font-weight: 600; margin: 2px 0 6px; }
+.timeline p { color: var(--slate); max-width: var(--measure); font-size: 16px; }
+
+/* skills */
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.skills h3 { font-family: var(--body); font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+.skills p { color: var(--slate); font-size: 15.5px; }
+
+/* education */
+.edu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; border-top: 1px solid var(--rule); }
+.edu div { padding: 20px 0; border-bottom: 1px solid var(--rule); }
+.edu b { display: block; font-weight: 600; }
+.edu span { color: var(--slate); font-size: 15px; }
+
+/* contact */
+.contact { padding: 120px 0 110px; }
+.contact h2 { font-weight: 700; font-variation-settings: "wdth" 100; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -1.2px; max-width: 16ch; margin-bottom: 22px; }
+.contact p { color: var(--slate); font-size: 18px; max-width: 52ch; margin-bottom: 32px; }
+.contact .links { display: flex; flex-wrap: wrap; gap: 10px; }
+
+footer { border-top: 1px solid var(--rule); padding: 26px 0 34px; font-size: 14px; color: var(--slate); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 980px) {
+  .hero .wrap, .case { grid-template-columns: 1fr; gap: 36px; }
+  .evidence ul { grid-template-columns: repeat(2, 1fr); }
+  .evidence li:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
+  .evidence li:nth-child(n+3) { border-top: 1px solid var(--rule); }
+  .skills { grid-template-columns: repeat(2, 1fr); }
+  .lead, .pair { grid-template-columns: 1fr; gap: 32px; }
+  .trio, .catalog { grid-template-columns: 1fr; gap: 0; }
+  .trio { gap: 22px; }
+  .series li { grid-template-columns: 52px minmax(0, 1fr); gap: 10px 14px; }
+  .series .state { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+  .product, .product.flip { grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 36px; }
+  .product.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 250px); }
+  .top nav { display: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .hero { padding-top: 36px; }
+  .evidence ul, .skills, .edu { grid-template-columns: 1fr; }
+  .evidence li { border-inline-start: 0 !important; padding-inline-start: 0 !important; border-top: 1px solid var(--rule); }
+  .evidence li:first-child { border-top: 0; }
+  .block { padding-top: 72px; }
+  .product, .product.flip { grid-template-columns: 1fr; gap: 26px; padding: 36px 0 0; }
+  .product.flip .shot { order: 0; }
+  .shot { order: 2 !important; height: 380px; max-width: 290px; width: 100%; margin: 10px auto 0; }
+  .catalog { margin-top: 0; }
+  .catalog div { grid-template-columns: 1fr; gap: 2px; }
+  .series li::before { font-size: 34px; }
+  .series .next::before { font-size: 22px; }
+  .sub { margin-top: 56px; }
+  .controls { grid-template-columns: 1fr; gap: 8px; }
+  .gain { margin-top: 14px; }
+  .id { gap: 18px; }
+  .face { width: 104px; height: 104px; font-size: 32px; }
+  .m-tick, .m-val { font-size: 19px; } .m-text { font-size: 21px; }
+  .hero h1 { font-size: 32px; letter-spacing: -.6px; }
+  .scope { padding: 12px; }
+  .top .btn.small { display: none; }
+}
+@media (max-width: 359px) {
+  .id { gap: 14px; } .face { width: 80px; height: 80px; } .hero h1 { font-size: 26px; }
+  .top .wrap { gap: 10px; } .langs a { padding: 8px 6px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="محمد عيد، العودة إلى الأعلى">ME</a>
+    <nav aria-label="الأقسام">
+      <a href="#research">الأبحاث</a>
+      <a href="#products">المنتجات</a>
+      <a href="#work">الهندسة</a>
+      <a href="#experience">الخبرة</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="langs" role="group" aria-label="اللغة"><a href="https://mo-eid200.github.io/" hreflang="en" lang="en">English</a><a href="https://mo-eid200.github.io/ar/" hreflang="ar" lang="ar" aria-current="page">العربية</a><a href="https://mo-eid200.github.io/sq/" hreflang="sq" lang="sq">Shqip</a></div>
+    <a class="btn small" href="../Mohamed_Eid_CV.pdf">تحميل السيرة الذاتية</a>
+    <button class="icon-btn" id="theme" aria-label="التبديل بين الوضع الفاتح والداكن">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="id">
+        <span class="face"><img src="../img/mohamed-eid.jpg" alt="محمد عيد، مهندس أنظمة ذكاء اصطناعي ومؤسس OpenQCore" width="148" height="148" onerror="this.remove()"></span>
+        <div>
+          <h1>محمد عيد</h1>
+          <p class="title">مهندس أنظمة ذكاء اصطناعي واتصالات. باحث مستقل يحضّر للدكتوراه</p>
+        </div>
+      </div>
+      <p class="statement">أكتشف متى يفقد وكلاء الذكاء الاصطناعي استقرارهم، وأبني أنظمة تحافظ عليه.</p>
+      <p class="pitch">تُطبّق أبحاثي <strong>نظرية التحكم على الذكاء الاصطناعي متعدد الوكلاء</strong>، وتضعها هندستي موضع التنفيذ: أقود منصة الذكاء الاصطناعي ومنتجات <a href="https://www.openqcore.com"><strong>OpenQCore</strong></a> في تيرانا. درست هندسة الاتصالات، وهي مجال قائم على التأخير والتغذية الراجعة.</p>
+      <div class="actions">
+        <a class="btn solid" href="#research">اقرأ الأبحاث</a>
+        <a class="btn" href="#products">شاهد المنتجات</a>
+        <a class="btn" href="../Mohamed_Eid_CV.pdf">تحميل السيرة الذاتية</a>
+      </div>
+    </div>
+
+    <figure class="scope" aria-labelledby="scope-title">
+      <div class="scope-head">
+        <h2 id="scope-title">حلقة متعددة الوكلاء، مباشرة</h2>
+        <span class="verdict" id="verdict" data-state="ok" aria-live="polite">مستقر</span>
+      </div>
+      <div class="screen">
+        <canvas id="plot" aria-label="إشارة الخطأ في حلقة الوكلاء عبر الزمن"></canvas>
+        <div class="readout" id="readout"></div>
+      </div>
+      <div class="controls">
+        <span class="lab" id="lab-n">الوكلاء</span>
+        <div class="seg" role="group" aria-labelledby="lab-n" data-key="n">
+          <button aria-pressed="false">1</button><button aria-pressed="true">2</button><button aria-pressed="false">3</button><button aria-pressed="false">4</button>
+        </div>
+        <span class="lab" id="lab-d">التأخير (خطوات)</span>
+        <div class="seg" role="group" aria-labelledby="lab-d" data-key="d">
+          <button aria-pressed="false">0</button><button aria-pressed="true">1</button><button aria-pressed="false">2</button><button aria-pressed="false">3</button>
+        </div>
+        <label for="k">قوة تصحيح الوكيل</label>
+        <div class="gain">
+          <span class="bound" id="bound">الحد</span>
+          <input id="k" type="range" min="0.05" max="1.2" step="0.01" value="0.30">
+        </div>
+      </div>
+      <figcaption class="scope-note">يقرأ كل وكيل قيمة مشتركة عمرها عدة خطوات ثم يصححها. ارفع قوة التصحيح فوق الحد المحدد وستفقد الحلقة استقرارها. هذا هو النموذج الذي تقوم عليه <a href="#research">أبحاثي</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="evidence" aria-label="النتائج">
+  <div class="wrap">
+    <ul>
+      <li><strong>3 أوراق</strong>منشورة للجميع، من خمس أوراق مخططة عن نظرية التحكم للذكاء الاصطناعي</li>
+      <li><strong>54 من 54</strong>تشغيلًا حقيقيًا لوكلاء لغويين، اكتشفت فيها أداتي تأخير الحلقة دون إخبارها به</li>
+      <li><strong>500+</strong>نقطة وصول برمجية في منصة الذكاء الاصطناعي التي صممتها وأقودها</li>
+      <li><strong>15 عامًا</strong>في شبكات الاتصالات وتقنية المعلومات والبرمجيات</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="research">
+  <div class="wrap">
+    <h2>الأبحاث</h2>
+    <div class="lead">
+      <div>
+        <p class="intro">عندما يصحح عدة وكلاء الحالة المشتركة نفسها، يعمل كل منهم بمعلومات مضى عليها عدة خطوات. وإذا اشتدت التصحيحات بدأت الحلقة تتأرجح ثم تخرج عن السيطرة، كما يحدث لحلقة تحكم متأخرة في شبكة أو آلة.</p>
+        <p class="intro">أحدد بدقة أين تقع هذه النقطة، وأختبرها بوكلاء حقيقيين مبنيين على نماذج لغوية، وأنشر الكود والبيانات ليتمكن أي شخص من التحقق.</p>
+        <p class="profiles"><a href="https://scholar.google.com/citations?user=CG0E2cQAAAAJ" rel="me">Google Scholar</a><a href="https://orcid.org/0009-0008-8404-978X" rel="me">ORCID</a><a href="https://www.researchgate.net/profile/Mohamed-Eid-91" rel="me">ResearchGate</a><a href="https://zenodo.org/communities/openqcore">مجتمع Zenodo</a></p>
+      </div>
+      <figure class="map">
+        <svg viewBox="0 0 560 330" role="img" aria-label="خريطة الاستقرار: ينخفض أقصى تصحيح تتحمله الحلقة من 2 دون تأخير إلى 1 عند خطوة واحدة، و0.62 عند خطوتين، و0.45 عند ثلاث">
+          <g id="map-grid"></g>
+          <path id="map-safe" class="m-safe"/>
+          <path id="map-line" class="m-line"/>
+          <g id="map-points"></g>
+          <text class="m-text" x="86" y="262">‫مستقر‬</text>
+          <text class="m-text m-bad" x="380" y="70">‫يخرج عن السيطرة‬</text>
+          <circle id="map-halo" class="m-halo" r="12"/><circle id="map-dot" class="m-dot" r="5.5"/>
+        </svg>
+        <figcaption>أقصى تصحيح يمكن أن يطبقه الوكلاء مجتمعين قبل أن تنهار الحلقة، مقابل عمر المعلومات لديهم. النقطة هي الحلقة التي ضبطتها أعلى الصفحة.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub">نظرية التحكم لأنظمة الذكاء الاصطناعي، سلسلة من خمس أوراق</h3>
+    <ol class="series">
+      <li>
+        <div>
+          <h4 dir="ltr" lang="en">Artificial Intelligence Needs Control Theory: Towards Stable, Adaptive, and Autonomous AI Systems</h4>
+          <p>تضع نموذج الحلقة المغلقة الذي تُبنى عليه السلسلة، مع شروط استقرار رياضية ودراسة مونت كارلو قابلة للتكرار بعدد 500 تجربة لكل صيغة.</p>
+        </div>
+        <div class="state"><span>نسخة أولية، 2026</span><a href="https://doi.org/10.5281/zenodo.23378509">اقرأ الورقة 1</a></div>
+      </li>
+      <li>
+        <div>
+          <h4 dir="ltr" lang="en">Delay-Induced Instability in Multi-Agent LLM Orchestration: Exact Stability Boundaries and a Delay-Aware Extension of UCCF</h4>
+          <p>تعطي الحد الدقيق بين حلقة تستقر وأخرى لا تستقر، ومتحكمًا يأخذ التأخير في الحسبان. اختُبرت بوكلاء حقيقيين مقابل 33 ادعاءً سُجّلت مسبقًا، مع نشر جميع النتائج.</p>
+        </div>
+        <div class="state"><span>نسخة أولية، 2026</span><a href="https://doi.org/10.5281/zenodo.23697430">اقرأ الورقة 2</a></div>
+      </li>
+      <li>
+        <div>
+          <h4 dir="ltr" lang="en">Reading Stability from Traces: Certifying Multi-Agent LLM Loops with Unknown Delay from Short, Contaminated Execution Logs</h4>
+          <p>تحدد هل النظام العامل مستقر من سجل قصير ودون معرفة تأخيره. قُيّمت على 2,880 سجلًا اصطناعيًا و54 تشغيلًا مسجلًا لوكلاء و4,050 زمن استجابة من بيئة إنتاج.</p>
+        </div>
+        <div class="state"><span>نسخة أولية، نوفمبر 2026</span><em>قيد تحكيم الأقران</em><a href="https://doi.org/10.5281/zenodo.24322430">اقرأ الورقة 3</a></div>
+      </li>
+      <li class="next">
+        <div>
+          <h4>الورقتان 4 و5</h4>
+          <p>قيد الإعداد. تنتقل السلسلة من التحليل إلى الأنظمة العاملة والعتاد.</p>
+        </div>
+        <div class="state"><span>التالي</span></div>
+      </li>
+    </ol>
+
+    <h3 class="sub">تعاون بحثي</h3>
+    <div class="pair">
+      <article>
+        <h4>المعهد المشترك للأبحاث النووية (JINR)، دوبنا</h4>
+        <p>عمل مع باحثين في المعهد على قياس الجرعة الإشعاعية وعلى إلكترونيات FPGA التي تقرأ كواشف الجسيمات. يعيدني هذا إلى العتاد، حيث بدأت رحلتي الهندسية.</p>
+        <p class="facts">جارٍ العمل. أول مخطوطة مشتركة قيد الإعداد.</p>
+      </article>
+      <article>
+        <h4>تفويض وكلاء الذكاء الاصطناعي</h4>
+        <p>عمل تصميمي علني مع باحث في تقييم الذكاء الاصطناعي حول سؤال واحد: كيف نتأكد أن الوكيل لا يتصرف إلا وتصريحه ما زال ساريًا.</p>
+        <p class="facts">نتجت عنه منصة اختبار التفويض أدناه.</p>
+      </article>
+    </div>
+
+    <h3 class="sub">أدوات مفتوحة المصدر</h3>
+    <div class="pair">
+      <article>
+        <h4>loopstab</h4>
+        <p>تقرأ سجل تشغيل أو أزمنة استجابة مقيسة، وتخبرك هل ستستقر حلقة الوكلاء أم ستتذبذب أم ستخرج عن السيطرة، ثم توصي بإعدادات آمنة.</p>
+        <p class="facts">وجدت التأخير في 54 من 54 تشغيلًا حقيقيًا، ولم تُصدر أي حكم واثق خاطئ.</p>
+        <a href="https://github.com/Mo-eid200/agent-loop-stability">loopstab على GitHub</a>
+      </article>
+      <article>
+        <h4>منصة اختبار التفويض عند الحد الأخير</h4>
+        <p>تصميم مرجعي لا يمكن فيه استخدام تصريح الوكيل بعد سحبه أبدًا، حتى مع الأعطال وانقسام الشبكة.</p>
+        <p class="facts">قواعد الأمان فيه صحيحة في جميع حالات فحص النموذج، وعددها 2.5 مليون حالة.</p>
+        <a href="https://github.com/Mo-eid200/final-boundary-harness">المنصة على GitHub</a>
+      </article>
+    </div>
+
+    <h3 class="sub">ما أعمل عليه الآن</h3>
+    <div class="trio">
+      <div><h4>أمان يُغلق عند الخطأ</h4><p>ذكاء اصطناعي يراقب قناة آمنة ولا يستطيع إلا تشديدها، فيكلّف الحكم الخاطئ الوصول ولا يكلّف الأمان أبدًا.</p></div>
+      <div><h4>وكلاء يعملون في العالم المادي</h4><p>ربط وكلاء الذكاء الاصطناعي بوحدات تحكم ميكانيكية، بدءًا بالصوبات الزراعية، حيث حد الاستقرار هو حد الأمان.</p></div>
+      <div><h4>الاستقرار على العتاد نفسه</h4><p>نقل هذه الفحوص إلى المتحكمات المدمجة، قرب مكان نشوء التأخير.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="products">
+  <div class="wrap">
+    <h2>منتجات OpenQCore</h2>
+    <p class="intro">OpenQCore شركة أبحاث وتقنيات ذكاء اصطناعي في تيرانا. أقود معمارها وهندستها، من توجيه النماذج إلى التطبيقات في أيدي الناس.</p>
+    <p class="visit"><a class="btn solid" href="https://www.openqcore.com">زر openqcore.com</a><a class="btn" href="https://www.chatqxt.com">تحدّث على chatqxt.com</a></p>
+
+    <article class="product">
+      <div class="shot"><img src="../img/qchat.webp" alt="QChat يخطط لثلاثة أيام في ألبانيا مع مصادره" width="620" height="1132"></div>
+      <div>
+        <h3>QChat</h3>
+        <p class="role">مساعد ذكاء اصطناعي على الويب وأندرويد</p>
+        <p>اسأل واكتب وتحدّث وابتكر مع Quark، بتسع لغات على الهاتف. يبحث مع ذكر المصادر، ويصنع الصور والفيديو، ويشغّل الأكواد، ويحتفظ بذاكرة يمكنك قراءتها ومسحها.</p>
+        <p class="status"><b>متاح</b> على الويب. تطبيق أندرويد قيد المراجعة في Google Play.</p>
+        <a class="btn" href="https://www.chatqxt.com">جرّبه على chatqxt.com</a>
+      </div>
+    </article>
+
+    <article class="product flip">
+      <div class="shot"><img src="../img/vendii.webp" alt="الشاشة الرئيسية لتطبيق VENDII بالعقارات والمركبات والوظائف" width="620" height="1240"></div>
+      <div>
+        <h3>VENDII</h3>
+        <p class="role">سوق للعقارات والمركبات والوظائف</p>
+        <p>قل ما تحتاجه بكلماتك وسيجده VENDII. يعمل بذكاء OpenQCore ويشمل الإعلانات والحجوزات والتوظيف والمراسلة وموجزًا اجتماعيًا، انطلاقًا من ألبانيا.</p>
+        <p class="status"><b>متاح</b> على الويب وعلى Google Play.</p>
+        <a class="btn" href="https://vendii.net">شاهده على vendii.net</a> <a class="btn" href="https://play.google.com/store/apps/details?id=net.vendii.app">حمّل تطبيق أندرويد</a>
+      </div>
+    </article>
+
+    <dl class="catalog">
+      <div><dt><a href="https://www.openqcore.com">منصة OpenQCore</a></dt><dd>محادثة ووكلاء ومعرفة وصوت خلف واجهة برمجية واحدة، مع انتقال تلقائي بين النماذج.</dd></div>
+      <div><dt><a href="https://www.openqcore.com/products/forge">Forge</a></dt><dd>وكيل برمجة يكتب الكود ويشغّله ويختبره ويصلحه في بيئة معزولة.</dd></div>
+      <div><dt><a href="https://www.openqcore.com/products/iris-vision">Iris Vision</a></dt><dd>محرك بصري واحد للصور والفيديو والمستندات والتحقق من الهوية.</dd></div>
+      <div><dt><a href="https://www.openqcore.com/products/q-shield">Q-Shield</a></dt><dd>أمان يفحص الرسائل وعمليات الدخول والمواقع، ويشرح كل حكم.</dd></div>
+      <div><dt><a href="https://www.openqcore.com/products/research">QResearch</a></dt><dd>مكان مفتوح ومجاني لنشر أبحاث الذكاء الاصطناعي وتحكيمها.</dd></div>
+      <div><dt>Q-pip</dt><dd>محادثات الفريق والمكالمات ودعم العملاء. يشغّل مراسلات VENDII اليوم.</dd></div>
+      <div><dt><a href="https://higza.com">HIGZA</a></dt><dd>متصفح ونظام تشغيل مبنيان على الذكاء الاصطناعي. قيد التطوير.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <h2>الهندسة</h2>
+    <p class="intro">منصتان صممتهما وبنيتهما من قاعدة البيانات إلى آخر شاشة، وكيف تتركب أجزاؤهما.</p>
+
+    <article class="case">
+      <div>
+        <h3>منصة OpenQCore</h3>
+        <p class="role">كبير معماريي ومهندسي أنظمة الذكاء الاصطناعي، من 2025 حتى الآن</p>
+        <p>منصة ذكاء اصطناعي لا ترتبط بنموذج واحد: تستدعي كل المنتجات أعلاه الواجهة نفسها، وتختار المنصة النموذج وتفحصه وتحسب تكلفته.</p>
+        <ul>
+          <li><b>توجيه بين عدة مزودي نماذج</b>، مع انتقال تلقائي عند تعطل أحدهم وتخفيض سلس عند نفاد الرصيد.</li>
+          <li><b>خفض زمن ظهور أول كلمة من 7.9 إلى 3.0 ثوانٍ</b> بقياس كل خطوة في مسار الطلب ونقل العمل خارجه.</li>
+          <li><b>أمان من الباب إلى الداخل:</b> تسجيل دخول بخطوتين، وكشف الدخول غير المعتاد، وبيئات معزولة للكود، وفحص مستمر.</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>Next.js</span><span>React Native</span><span>OpenTelemetry</span></div>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 520 300" role="img" aria-label="معمار OpenQCore: تستدعي المنتجات واجهة واحدة توجّه إلى عدة محركات نماذج">
+          <g>
+            <rect class="d-box" x="10" y="20" width="130" height="56" rx="10"/><text class="d-text" x="24" y="44">‫لوحة التحكم‬</text><text class="d-sub" x="24" y="62">‫Next.js، 9 لغات‬</text>
+            <rect class="d-box" x="10" y="122" width="130" height="56" rx="10"/><text class="d-text" x="24" y="146">QChat</text><text class="d-sub" x="24" y="164">‫الويب وأندرويد‬</text>
+            <rect class="d-box" x="10" y="224" width="130" height="56" rx="10"/><text class="d-text" x="24" y="248">VENDII</text><text class="d-sub" x="24" y="266">‫الويب وأندرويد‬</text>
+          </g>
+          <rect class="d-box hot" x="196" y="96" width="140" height="108" rx="12"/>
+          <text class="d-text" x="212" y="124">OpenQCore API</text>
+          <text class="d-sub" x="212" y="144">‫+500 نقطة وصول‬</text>
+          <text class="d-sub" x="212" y="162">‫وكلاء، RAG، ذاكرة‬</text>
+          <text class="d-sub" x="212" y="180">‫صوت، مستندات‬</text>
+          <g>
+            <rect class="d-box" x="392" y="30" width="118" height="44" rx="10"/><text class="d-text" x="406" y="57">‫اللغة‬</text>
+            <rect class="d-box" x="392" y="128" width="118" height="44" rx="10"/><text class="d-text" x="406" y="155">‫الرؤية‬</text>
+            <rect class="d-box" x="392" y="226" width="118" height="44" rx="10"/><text class="d-text" x="406" y="253">‫الصوت‬</text>
+          </g>
+          <path class="d-line" d="M140 48 C170 48 168 130 196 130 M140 150 H196 M140 252 C170 252 168 172 196 172"/>
+          <path class="d-line" d="M336 130 C366 130 362 52 392 52 M336 150 H392 M336 172 C366 172 362 248 392 248"/>
+        </svg>
+        <figcaption>واجهة برمجية واحدة لكل المنتجات، وعدة نماذج خلف كل نوع من العمل.</figcaption>
+      </figure>
+    </article>
+
+    <article class="case">
+      <div>
+        <h3>TAHEEL</h3>
+        <p class="role">المطور الوحيد للنظام كاملًا، 2024 إلى 2026؛ والآن مستشار تقني عند الطلب</p>
+        <p>منصة إماراتية تنقل طلبات الخدمات الحكومية إلى الإنترنت، وتخدم قاعدة عملاء كبيرة فعليًا.</p>
+        <ul>
+          <li><b>بنيتها وحدي من البداية للنهاية:</b> تطبيق الويب وتطبيقا أندرويد وiOS والخادم وطبقة الذكاء الاصطناعي.</li>
+          <li><b>تصل الطلبات مباشرة إلى المختص في الوزارة</b> مع المستندات، فيقدّم العملاء على مدار الساعة دون زيارة الفروع.</li>
+          <li><b>مساعد ذكي</b> ينشئ الطلبات ويتابعها، وقراءة آلية للمستندات، وإشعارات بالمستندات الناقصة.</li>
+        </ul>
+        <div class="tags"><span>Next.js</span><span>Firebase</span><span>Android</span><span>iOS</span><span>OCR</span><span>مساعد ذكي</span></div>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 520 220" role="img" aria-label="مسار TAHEEL: يقدّم العميل في التطبيق، وتوجّه المنصة الطلب مع المستندات إلى مختص الوزارة">
+          <rect class="d-box" x="10" y="80" width="120" height="60" rx="10"/><text class="d-text" x="26" y="106">‫العميل‬</text><text class="d-sub" x="26" y="124">‫ويب أو هاتف، 24/7‬</text>
+          <rect class="d-box hot" x="190" y="60" width="140" height="100" rx="12"/><text class="d-text" x="206" y="88">TAHEEL</text><text class="d-sub" x="206" y="108">‫مساعد ذكي، OCR‬</text><text class="d-sub" x="206" y="126">‫متابعة، تنبيهات‬</text>
+          <rect class="d-box" x="390" y="80" width="120" height="60" rx="10"/><text class="d-text" x="406" y="106">‫الوزارة‬</text><text class="d-sub" x="406" y="124">‫المختص‬</text>
+          <path class="d-line" d="M130 104 H190 M330 104 H390"/>
+          <path class="d-line" d="M390 122 C360 122 360 186 260 186 C160 186 160 122 130 122" stroke-dasharray="4 4"/>
+          <text class="d-sub" x="214" y="206">‫تحديثات الحالة تعود إلى العميل‬</text>
+        </svg>
+        <figcaption>تصل الطلبات إلى المختص المناسب مع المستندات، وتعود الحالة تلقائيًا.</figcaption>
+      </figure>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="experience">
+  <div class="wrap">
+    <h2>الخبرة</h2>
+    <p class="intro">من مواقع الاتصالات وطاولات العتاد إلى منصات الذكاء الاصطناعي.</p>
+    <ol class="timeline" reversed>
+      <li><span class="when">2025 حتى الآن، تيرانا</span><h3>كبير معماريي ومهندسي أنظمة الذكاء الاصطناعي، OpenQCore</h3><p>توجيه الأبحاث والمعمار والبناء الفعلي للمنصة ومنتجاتها.</p></li>
+      <li><span class="when">2024 إلى 2026، الإمارات</span><h3>المطور الوحيد للنظام كاملًا، TAHEEL</h3><p>منصة معاملات حكومية على الويب وأندرويد وiOS مع الخادم والذكاء الاصطناعي. والآن مستشار تقني عند الطلب.</p></li>
+      <li><span class="when">2023 إلى 2024، الإمارات</span><h3>مدير فريق التقنية والعمليات، IV-CORE</h3><p>قدت فريقًا من ستة أشخاص وسلّمت 36 مشروعًا برمجيًا؛ ورفع تحسين الإجراءات كفاءة العمليات 20%.</p></li>
+      <li><span class="when">2019 إلى 2023</span><h3>مطور مستقل للأنظمة الكاملة</h3><p>تطبيقات ويب وهاتف بنيتها كاملة لعملاء، منها تطبيق لبث الفيديو.</p></li>
+      <li><span class="when">2018 إلى 2023، تبليسي</span><h3>قائد التقنية، Royal Towers وEASY GO</h3><p>البنية التحتية وأمن البيانات وترقية الأنظمة؛ أنظمة أكفأ بنسبة 15% وتكاليف تشغيل أقل بنسبة 10%.</p></li>
+      <li><span class="when">2015 إلى 2018، الكويت</span><h3>مهندس مواقع اتصالات، Ooredoo</h3><p>تركيب شبكات الاتصالات وإصلاح أعطالها؛ تحسن أداء الشبكة 10%.</p></li>
+      <li><span class="when">2011 إلى 2015، القاهرة</span><h3>مهندس LC، Compu Sciences</h3><p>دعم تقنية المعلومات والشبكات، وسنة من العمل اليدوي على العتاد: إصلاح اللوحات واللحام والأنظمة المدمجة والمتحكمات الدقيقة.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="skills">
+  <div class="wrap">
+    <h2>بماذا أعمل</h2>
+    <p class="intro">الخادم والواجهة والهاتف عمل واحد بالنسبة لي، وتشكّل الأبحاث طريقة تصميمي للثلاثة.</p>
+    <div class="skills">
+      <div><h3>أنظمة الذكاء الاصطناعي</h3><p>أنظمة متعددة الوكلاء، ودمج النماذج اللغوية من عدة مزودين، وRAG والذاكرة، والصوت، وOCR وفهم المستندات، وتجهيز بيانات الضبط الدقيق.</p></div>
+      <div><h3>الخادم</h3><p>Python وFastAPI والخدمات غير المتزامنة وتصميم REST API وPostgreSQL وSQLAlchemy وRedis وDocker وOpenTelemetry وPrometheus.</p></div>
+      <div><h3>الواجهة والهاتف</h3><p>TypeScript وReact وNext.js وReact Native مع Expo، وتعدد اللغات مع دعم الكتابة من اليمين لليسار، وواجهات متجاوبة وميسّرة للجميع.</p></div>
+      <div><h3>الاعتمادية</h3><p>تحليل استقرار حلقات التغذية الراجعة، وفحص النماذج، واختبار الطفرات، واختبار الخصائص ومونت كارلو، والتكامل المستمر.</p></div>
+      <div><h3>العتاد والاتصالات</h3><p>&#8206;C و&#8206;C++&#8206;، والأنظمة المدمجة والمتحكمات الدقيقة، وإصلاح اللوحات، وتركيب شبكات الاتصالات وإصلاح أعطالها.</p></div>
+      <div><h3>القيادة</h3><p>إدارة التغيير، وتحسين العمليات والإجراءات، وإدارة أصحاب المصلحة والميزانيات، من ماجستير إدارة الأعمال وقيادة الفرق.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="education">
+  <div class="wrap">
+    <h2>التعليم</h2>
+    <div class="edu" style="margin-top:28px">
+      <div><b>بكالوريوس هندسة الاتصالات الإلكترونية والكهربائية</b><span>جامعة القاهرة، مشروع التخرج بامتياز</span></div>
+      <div><b>ماجستير إدارة الأعمال (MBA)</b><span>جامعة الشعب، مشروع ختامي عن إدارة التغيير في نوكيا</span></div>
+      <div><b>ماجستير تقنية المعلومات</b><span>جامعة الشعب، قيد الدراسة</span></div>
+      <div><b>بكالوريوس نظم المعلومات</b><span>أكاديمية الفراعنة، مشروع بامتياز</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>اعمل معي على ذكاء اصطناعي يبقى مستقرًا.</h2>
+    <p>للأبحاث المشتركة، أو التعاون في الدكتوراه أو المعامل، أو نظام ذكاء اصطناعي يجب أن يصمد في الاستخدام، البريد الإلكتروني أسرع طريق إليّ.</p>
+    <div class="links">
+      <a class="btn solid" href="mailto:MohamedAEid@outlook.com">MohamedAEid@outlook.com</a>
+      <a class="btn" href="../Mohamed_Eid_CV.pdf">تحميل السيرة الذاتية</a>
+      <a class="btn" href="https://www.linkedin.com/in/mohamed-eid-489670262" rel="me">LinkedIn</a>
+      <a class="btn" href="https://github.com/Mo-eid200" rel="me">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 محمد عيد. <a href="https://www.openqcore.com">openqcore.com</a>, <a href="https://www.chatqxt.com">chatqxt.com</a>, <a href="https://vendii.net">vendii.net</a></span>
+    <span>صُممت وبُنيت يدويًا بـ HTML وCSS وJavaScript فقط. <a href="https://github.com/Mo-eid200/Mo-eid200.github.io">الكود على GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* ---------- theme ---------- */
+  var root = document.documentElement;
+  try { var t = localStorage.getItem("theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+  document.getElementById("theme").addEventListener("click", function () {
+    var cur = root.getAttribute("data-theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    draw();
+  });
+
+  /* ---------- the instrument ----------
+     e[t+1] = e[t] - k * N * e[t-D]; stable iff K = kN < kappa(D) = 2 sin(pi / (2(2D+1))) */
+  var L = { ok: "مستقر", warn: "تذبذب مستمر", bad: "يخرج عن السيطرة", limit: "الحد", scale: "scale", none: "دون تأخير", one: "خطوة واحدة", many: "خطوتان", three: "‫3 خطوات‬" };
+  var state = { n: 2, d: 1, k: 0.30 };
+  var canvas = document.getElementById("plot"), ctx = canvas.getContext("2d");
+  var readout = document.getElementById("readout"), verdict = document.getElementById("verdict");
+  var slider = document.getElementById("k"), bound = document.getElementById("bound");
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var WINDOW = 90, series = [], t = 0, timer = null;
+
+  function kappa(D) { return 2 * Math.sin(Math.PI / (2 * (2 * D + 1))); }
+  function css(v) { return getComputedStyle(root).getPropertyValue(v).trim(); }
+
+  function classify() {
+    var K = state.k * state.n, kap = kappa(state.d), m = K / kap;
+    if (m < 0.97) return { s: "ok", label: L.ok, K: K, kap: kap };
+    if (m <= 1.03) return { s: "warn", label: L.warn, K: K, kap: kap };
+    return { s: "bad", label: L.bad, K: K, kap: kap };
+  }
+
+  function reset() {
+    series = [1]; t = 0;
+    var hist = [];
+    for (var i = 0; i < 4; i++) hist.push(1);
+    state.hist = hist;                                 // e[t], e[t-1], ... (rested at 1)
+    update();
+    if (reduce) { for (var j = 0; j < WINDOW; j++) step(); draw(); }
+  }
+
+  function step() {
+    var h = state.hist, e = h[0] - state.k * state.n * h[state.d];
+    if (t > 0 && t % 48 === 0 && classify().s !== "bad") e += (t / 48) % 2 ? -0.9 : 0.9;   // a disturbance hits the loop
+    if (!isFinite(e) || Math.abs(e) > 1e6) e = Math.sign(e || 1) * 1e6;
+    h.unshift(e); h.length = 4;
+    series.push(e); t++;
+    if (series.length > WINDOW + 1) series.shift();
+  }
+
+  function update() {
+    var c = classify();
+    verdict.textContent = c.label; verdict.dataset.state = c.s;
+    plotState(c);
+    readout.innerHTML = "K = N×k = <b>" + c.K.toFixed(2) + "</b><br>" + L.limit + " κ(D) = <b>" + c.kap.toFixed(3) + "</b>";
+    var lim = c.kap / state.n, min = +slider.min, max = +slider.max;
+    var pct = Math.min(1, Math.max(0, (lim - min) / (max - min)));
+    bound.style.left = "calc(" + (pct * 100) + "% + " + (8 - pct * 16) + "px)";
+    bound.style.display = lim > max ? "none" : "";
+    bound.textContent = L.limit + " " + lim.toFixed(2);
+  }
+
+  function size() {
+    var r = canvas.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+
+  function draw() {
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w) return;
+    ctx.clearRect(0, 0, w, h);
+    // graticule, like an oscilloscope
+    var cols = 10, rows = 6;
+    ctx.lineWidth = 1;
+    for (var i = 1; i < cols; i++) { ctx.strokeStyle = css("--grid"); ctx.beginPath(); ctx.moveTo(i * w / cols + .5, 0); ctx.lineTo(i * w / cols + .5, h); ctx.stroke(); }
+    for (var j = 1; j < rows; j++) { ctx.strokeStyle = j === rows / 2 ? css("--grid-major") : css("--grid"); ctx.beginPath(); ctx.moveTo(0, j * h / rows + .5); ctx.lineTo(w, j * h / rows + .5); ctx.stroke(); }
+    // trace
+    var c = classify(), color = c.s === "bad" ? css("--bad") : (c.s === "warn" ? css("--warn") : css("--cobalt"));
+    var peak = 1; for (var q = 0; q < series.length; q++) peak = Math.max(peak, Math.abs(series[q]));
+    var mid = h / 2, amp = h * 0.40 / peak, dx = w / WINDOW;
+    ctx.strokeStyle = color; ctx.lineWidth = 2.2; ctx.lineJoin = "round";
+    ctx.shadowColor = color; ctx.shadowBlur = 6;
+    ctx.beginPath();
+    for (var p = 0; p < series.length; p++) {
+      var x = p * dx, y = mid - series[p] * amp;
+      p ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+    }
+    ctx.stroke(); ctx.shadowBlur = 0;
+    var last = series[series.length - 1];
+    ctx.fillStyle = color; ctx.beginPath(); ctx.arc((series.length - 1) * dx, mid - last * amp, 3.5, 0, 7); ctx.fill();
+    if (peak > 1.5) { ctx.fillStyle = css("--slate"); ctx.font = "500 11.5px IBM Plex Mono, monospace"; ctx.fillText(L.scale + " \u00d7" + (peak < 1000 ? peak.toFixed(0) : peak.toExponential(0)), 10, h - 10); }
+  }
+
+  function loop() {
+    step(); draw();
+    if (t > WINDOW * 2 && classify().s === "bad") reset();
+  }
+
+  function start() {
+    clearInterval(timer);
+    if (!reduce) timer = setInterval(loop, 70);
+  }
+
+  document.querySelectorAll(".seg").forEach(function (g) {
+    g.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"); if (!b) return;
+      g.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      state[g.dataset.key] = +b.textContent;
+      reset();
+    });
+  });
+  slider.addEventListener("input", function () { state.k = +slider.value; reset(); });
+
+  /* ---------- the stability map, from the same formula ---------- */
+  var NS = "http://www.w3.org/2000/svg", MX = 60, MW = 480, MY = 18, MH = 262, DMAX = 3, KMAX = 2.2;
+  function mx(d) { return MX + d / DMAX * MW; }
+  function my(K) { return MY + MH - Math.min(K, KMAX) / KMAX * MH; }
+  function put(parent, tag, attrs, text) {
+    var e = document.createElementNS(NS, tag);
+    for (var a in attrs) e.setAttribute(a, attrs[a]);
+    if (text != null) e.textContent = text;
+    document.getElementById(parent).appendChild(e);
+  }
+  (function () {
+    [0, 1, 2].forEach(function (K) {
+      put("map-grid", "line", { class: "m-axis", x1: MX, x2: MX + MW, y1: my(K), y2: my(K) });
+      put("map-grid", "text", { class: "m-tick", x: MX - 14, y: my(K) + 4, "text-anchor": "end" }, K);
+    });
+    var pts = [];
+    for (var d = 0; d <= DMAX; d++) {
+      pts.push(mx(d) + " " + my(kappa(d)));
+      put("map-grid", "text", { class: "m-tick", x: mx(d), y: MY + MH + 22, "text-anchor": d === 0 ? "start" : d === DMAX ? "end" : "middle" }, d === 0 ? L.none : d === 1 ? L.one : (d === 2 ? L.many : L.three).replace("{n}", d));
+      put("map-points", "circle", { class: "m-node", cx: mx(d), cy: my(kappa(d)), r: 4.5 });
+      put("map-points", "text", { class: "m-val", x: mx(d) + (d === DMAX ? 0 : 10), y: my(kappa(d)) - 12, "text-anchor": d === DMAX ? "end" : "start" }, kappa(d).toFixed(2).replace(".00", ""));
+    }
+    document.getElementById("map-line").setAttribute("d", "M" + pts.join("L"));
+    document.getElementById("map-safe").setAttribute("d", "M" + pts.join("L") + "L" + mx(DMAX) + " " + my(0) + "L" + mx(0) + " " + my(0) + "Z");
+  })();
+  function plotState(c) {
+    var v = c.s === "bad" ? "--bad" : c.s === "warn" ? "--warn" : "--ok";
+    ["map-dot", "map-halo"].forEach(function (id) {
+      var e = document.getElementById(id);
+      e.setAttribute("cx", mx(state.d)); e.setAttribute("cy", my(c.K));
+      e.style.setProperty("--dot", "var(" + v + ")");
+    });
+  }
+
+  // only animate while visible
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) { en[0].isIntersecting ? start() : clearInterval(timer); }).observe(canvas);
+  } else { start(); }
+  window.addEventListener("resize", size);
+  reset(); size();
+})();
+</script>
+</body>
+</html>

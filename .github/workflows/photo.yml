@@ -1,0 +1,39 @@
+# Keeps the portrait the same as the GitHub profile picture.
+# Change the picture on GitHub and the site follows within a day, or press "Run workflow" to do it at once.
+name: Update portrait
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  photo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the profile picture and save it if it is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 "https://github.com/${GITHUB_REPOSITORY_OWNER}.png?size=460" -o /tmp/photo
+          new=$(sha256sum /tmp/photo | cut -d' ' -f1)
+          if [ "$new" = "$(cat img/photo.sha256 2>/dev/null || true)" ]; then echo "Same picture."; exit 0; fi
+          pip install --quiet pillow
+          python3 - <<'PY'
+          from PIL import Image
+          im = Image.open("/tmp/photo").convert("RGB")
+          assert min(im.size) >= 200, im.size
+          side = min(im.size); x = (im.width - side) // 2; y = (im.height - side) // 2
+          im.crop((x, y, x + side, y + side)).resize((460, 460), Image.LANCZOS).save("img/mohamed-eid.jpg", quality=92)
+          PY
+          echo "$new" > img/photo.sha256
+          sed -i "s|<lastmod>.*</lastmod>|<lastmod>$(date -u +%F)</lastmod>|" sitemap.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/mohamed-eid.jpg img/photo.sha256 sitemap.xml
+          git commit -m "Update portrait from the GitHub profile"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
